@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: rgba(0,0,0,0.6);
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#home {
+  background: linear-gradient(to right, #1f4037, #99f2c8);
+}
+
+#about {
+  background: #333;
+}
+
+#contact {
+  background: #111;
+}
